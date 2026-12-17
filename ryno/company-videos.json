@@ -2,6 +2,17 @@
   "version": 1,
   "videos": [
     {
+      "id": "tDqr3XHIgnY",
+      "title": "市场痛感不足、半导体止跌条件与 NVDA 利空",
+      "published_et": "2026-12-15T20:26:12-05:00",
+      "coverage": "完整字幕",
+      "companies": {
+        "NVDA": {
+          "view": "Ryno 认为暂停部分对华芯片交付及由销售转向租赁的报道增加短期盈利与折旧压力，政策和治理不确定性尚未出清；但其长线观点并非彻底看空，认为利空出清、市场情绪平复后，NVDA 不应停留在当前估值/价位。"
+        }
+      }
+    },
+    {
       "id": "g8iNsD4YBGc",
       "title": "三巫日前买盘稀缺：NVDA、MSFT、META",
       "published_et": "2026-12-14T20:06:19-05:00",
